@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://blanpeqns68v1"]
+
+[sub_resource type="TileSet" id="TileSet_g245i"]
+
+[sub_resource type="TileSet" id="TileSet_0ugm7"]
+
+[node name="Map" type="TileMapLayer" unique_id=1854366949]
+tile_set = SubResource("TileSet_g245i")
+
+[node name="Terrain" type="TileMapLayer" parent="." unique_id=752348884]
+tile_set = SubResource("TileSet_0ugm7")
